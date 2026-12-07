@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | AgriGuard Smart System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🌾 AgriGuard Smart System
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="history.html">History</a>
+
+        <a href="profile.html">Profile</a>
+
+        <a href="settings.html">Settings</a>
+
+        <a href="login.html">Logout</a>
+
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <h1>Smart Farm Dashboard</h1>
+
+    <div class="dashboard-card">
+
+        <h2>👨 Farmer Information</h2>
+
+        <p><b>Name:</b> Swati</p>
+
+        <p><b>Farm:</b> Smart Farm</p>
+
+        <p><b>RFID Card ID:</b> <span id="cardid">AG001</span></p>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h2>📡 Sensor Status</h2>
+
+        <p>IR Sensor : <span id="sensorStatus">Waiting...</span></p>
+
+        <p>System Status : <span id="status">SAFE</span></p>
+
+        <p>LED : <span id="ledStatus">OFF</span></p>
+
+        <p>Buzzer : <span id="buzzerStatus">OFF</span></p>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h2>⏰ Live Time</h2>
+
+        <p>Date : <span id="date"></span></p>
+
+        <p>Time : <span id="time"></span></p>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h2>🎮 System Controls</h2>
+
+        <button onclick="demoAuthorized()">
+            ✅ Authorized Entry
+        </button>
+
+        <br><br>
+
+        <button onclick="demoAlert()">
+            🚨 Unauthorized Alert
+        </button>
+
+        <br><br>
+
+        <button onclick="enableNightMode()">
+            🌙 Night Mode
+        </button>
+
+        <br><br>
+
+        <button onclick="disableNightMode()">
+            ☀ Day Mode
+        </button>
+
+        <br><br>
+
+        <button onclick="resetSystem()">
+            🔄 Reset System
+        </button>
+
+    </div>
+
+
+    <div class="dashboard-card">
+
+        <h2>📜 Event History</h2>
+
+        <table border="1" width="100%" id="historyTable">
+
+            <tr>
+
+                <th>RFID Card</th>
+
+                <th>Status</th>
+
+                <th>Time</th>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<footer>
+
+    <h3>🌾 AgriGuard Smart System</h3>
+
+    <p>
+        IoT Based Smart Agriculture Security System
+    </p>
+
+    <p>
+        RFID | IR Sensor | Smart Dashboard | Voice Alert
+    </p>
+
+</footer>
+<script src="language.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

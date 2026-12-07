@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farmer Registration | AgriGuard Smart System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="register-container">
+
+    <div class="register-box">
+
+        <h1>🌾 AgriGuard Smart System</h1>
+
+        <h2>Farmer Registration</h2>
+
+        <p>Create your account to secure your farm.</p>
+
+        <form onsubmit="registerUser(event)">
+
+            <label>Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter Full Name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="Enter Mobile Number" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter Email Address" required>
+
+            <label>Farm Name</label>
+            <input type="text" id="farmname" placeholder="Enter Farm Name" required>
+
+            <label>Village</label>
+            <input type="text" id="village" placeholder="Enter Village Name" required>
+
+            <label>District</label>
+            <input type="text" id="district" placeholder="Enter District" required>
+
+            <label>State</label>
+            <input type="text" id="state" placeholder="Enter State" required>
+
+            <label>RFID Card ID</label>
+            <input type="text" id="rfid" placeholder="Scan or Enter RFID Card ID" required>
+
+            <label>Password</label>
+            <input type="password" id="regpassword" placeholder="Create Password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmpassword" placeholder="Confirm Password" required>
+
+            <br>
+
+            <input type="checkbox" onclick="showRegisterPassword()">
+
+            Show Password
+
+            <br><br>
+
+            <button type="submit">
+                Register
+            </button>
+
+            <br><br>
+
+            <p>Already have an account?</p>
+
+            <a href="login.html">
+                <button type="button">
+                    Login Here
+                </button>
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
+<script src="language.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

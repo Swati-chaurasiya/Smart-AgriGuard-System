@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Settings | AgriGuard Smart System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌾 AgriGuard Smart System</div>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="history.html">History</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<div class="settings">
+
+<h1>⚙️ Settings</h1>
+
+<div class="settings-card">
+
+<h2>Appearance</h2>
+
+<button onclick="enableNightMode()">🌙 Dark Mode</button>
+
+<br><br>
+
+<button onclick="disableNightMode()">☀️ Light Mode</button>
+
+</div>
+
+<div class="settings-card">
+
+<h2>Voice Alert</h2>
+
+<button onclick="voiceAlert()">🔊 Test Voice Alert</button>
+
+</div>
+
+<div class="settings-card">
+
+<h2>Notifications</h2>
+
+<label>
+
+<input type="checkbox" checked>
+
+Enable Notifications
+
+</label>
+
+</div>
+
+<div class="settings-card">
+
+<h2>Logout</h2>
+
+<button onclick="logoutUser()">
+
+🚪 Logout</button>
+
+</button>
+
+</div>
+
+<div class="settings-card">
+
+<h2>🌐 Language</h2>
+
+<select id="language"
+onchange="changeLanguage()"
+
+<option>English</option>
+
+<option>Hindi</option>
+
+</select>
+
+</div>
+
+<div class="settings-card">
+
+<h2>ℹ️ About System</h2>
+
+<p>
+
+AgriGuard Smart System is an IoT-based crop protection system that uses RFID and IR Sensor technology to detect unauthorized access and protect agricultural fields.
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>🌾 AgriGuard Smart System</h3>
+
+<p>Smart Agriculture Security using RFID & IR Sensor</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+<script src="language.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

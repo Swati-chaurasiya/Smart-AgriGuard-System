@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>History | AgriGuard Smart System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🌾 AgriGuard Smart System
+    </div>
+
+    <nav>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="profile.html">Profile</a>
+
+        <a href="settings.html">Settings</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<div class="history-page">
+
+    <h1>📜 Event History</h1>
+
+    <input type="text"
+           id="searchBox"
+           placeholder="Search by RFID or Status..."
+           onkeyup="searchHistory()">
+
+    <br><br>
+
+    <table id="historyTable">
+
+        <tr>
+
+            <th>RFID Card</th>
+
+            <th>Status</th>
+
+            <th>Date</th>
+
+            <th>Time</th>
+
+        </tr>
+
+        <tr>
+
+            <td>AG001</td>
+
+            <td style="color:green;">Authorized</td>
+
+            <td>27-07-2026</td>
+
+            <td>10:30 AM</td>
+
+        </tr>
+
+        <tr>
+
+            <td>XYZ999</td>
+
+            <td style="color:red;">Unauthorized</td>
+
+            <td>27-07-2026</td>
+
+            <td>10:45 AM</td>
+
+        </tr>
+
+    </table>
+
+    <br>
+
+    <button onclick="clearHistory()">
+        🗑 Clear History
+    </button>
+
+    <button onclick="downloadHistory()">
+        📥 Download Report
+    </button>
+
+</div>
+
+<br><br>
+
+    <div class="history-summary">
+
+        <h2>📊 History Summary</h2>
+
+        <p>Total Authorized Entries :
+            <span id="authorizedCount">1</span>
+        </p>
+
+        <p>Total Unauthorized Entries :
+            <span id="unauthorizedCount">1</span>
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <h3>🌾 AgriGuard Smart System</h3>
+
+    <p>RFID Based Smart Crop Protection System</p>
+
+    <p>© 2026 AgriGuard | All Rights Reserved</p>
+
+</footer>
+<script src="language.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
